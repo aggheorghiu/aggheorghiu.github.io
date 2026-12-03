@@ -30,6 +30,17 @@ setInterval(updateLabel, 10000);
 const filme = [
   {
     type: "movie",
+    title: "Bitconned",
+    cast: ["Ray Trapani", "Nathaniel Popper", "Andrew Aguirre"],
+    cover: "covers/Bitconned.jpg",
+    year: 2024,
+    rating: "6.5 IMDb",
+    description:
+      "In this true-crime documentary, three guys exploit the freewheeling cryptocurrency market to scam millions from investors and bankroll lavish lifestyles.",
+    tags: ["#Fraud", "#Compliance", "#MoneyLaundering"],
+  },
+  {
+    type: "movie",
     title: "How Money Actually Works",
     cast: ["Johnny Harris"],
     cover: "covers/How_Money_Actually_Works.png",
